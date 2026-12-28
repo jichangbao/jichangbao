@@ -35,3 +35,5 @@ Clash梯子推荐：https://clashtizi.co/
 梯子GitHub：https://tizigithub.co
 
 V2rayN机场推荐：https://v2raynjichang.com/
+
+- [梯子推荐](https://tizituijianhub.co/) — 梯子推荐HUB：2027 年 40 家专线梯子实测排行，含测速、价格与优惠码
