@@ -37,3 +37,4 @@ V2rayN机场推荐：https://v2raynjichang.com/
 机场推荐：https://www.findjichang.com/
 
 - [梯子推荐](https://tizituijianhub.co/) — 梯子推荐HUB：2027 年 40 家专线梯子实测排行，含测速、价格与优惠码
+- [梯子指南PRO](https://tizizhinanpro.blog/) — 2027 年 40 款梯子实测排行，附 sing-box、v2rayN、Clash 客户端教程
